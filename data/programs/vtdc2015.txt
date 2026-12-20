@@ -1,0 +1,11 @@
+# VTDC 2015 (8th VTDC), held with HPDC 2015
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Efficient High Performance Computing in the Cloud | Abhishek Gupta {Abhishek Gupta Dblpbixgeaeyc}
+@invited Bridging the Divide Between HPC and Commodity System Software | John R. Lange {John R. Lange Dblpgfxdhea}
+@invited HARNESS: Bringing Real Hardware Heterogeneity to the Cloud | Guillaume Pierre {Guillaume Pierre Dblpgdxggej}
+A2L2: An Application Aware Flexible HPC Scheduling Model for Low-Latency Allocation | Gonzalo Pedro Rodrigo Álvarez {Gonzalo Pedro Rodrigo Álvarez Dblpbgdxffdi}; Per-Olov Östberg {Per-Olov Östberg Dblpcfxgeei}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+Optimizing Xen Inter-domain Communications | Sébastien Christophe Frédérique Frémal {Sébastien Christophe Frédérique Frémal Dblpbgixeaha}; Michel Bagein {Michel Bagein Dblpgbxedea}; Pierre Manneback {Pierre Manneback Dblpbixdhej}
+Umbrella: A Portable Environment Creator for Reproducible Computing on Clusters, Clouds, and Grids | Haiyan Meng {Haiyan Meng Dblpbgfxbcia}; Douglas Thain {Douglas Thain Dblpidxbihb}
+Integrating Containers into Workflows: A Case Study Using Makeflow, Work Queue, and Docker | Charles Zheng {Charles Zheng Dblpadxjedjyc}; Douglas Thain {Douglas Thain Dblpidxbihb}

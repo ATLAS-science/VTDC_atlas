@@ -1,0 +1,10 @@
+# VTDC 2010 (4th VTDC), held with HPDC 2010
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+DistriBit: a distributed dynamic binary translator system for thin client computing | Haibing Guan {Haibing Guan Dblpjgxfgia}; Yindong Yang {Yindong Yang Dblpafxecdg}; Kai Chen {Kai Chen Dblpcxkaicheng}; Yi Ge {Yi Ge Dblphjxfebh}; Liang Liu {Liang Liu Dblpbaxgbhiyba}; Ying Chen {Ying Chen Dblpcbxffcbye}
+Cluster-wide context switch of virtualized jobs | Fabien Hermenier {Fabien Hermenier Dblpjaxefjb}; Adrien Lebre {Adrien Lebre Dblpcfxgeic}; Jean-Marc Menaud {Jean-Marc Menaud Dblpabxceee}
+Pools of virtual boxes: building campus grids with virtual machines | David J. Herzfeld {David J. Herzfeld Dblpibxifcd}; Lars E. Olson {Lars E. Olson Dblpoxlarsolsonc}; Craig A. Struble {Craig A. Struble Dblpfaxgabf}
+Storage deduplication for Virtual Ad Hoc Network testbed by File-level Block Sharing | Chang-Han Jong {Chang-Han Jong Dblpijxifce}; Cho-Yu Jason Chiang {Cho-Yu Jason Chiang Dblpgixgijg}; Taichuan Lu {Taichuan Lu Dblpcdxifce}; Alexander Poylisher {Alexander Poylisher Dblpchxgcgb}; Constantin Serban {Constantin Serban Dblpbgxehdi}
+Janus: a cross-layer soft real-time architecture for virtualization | Raoul Rivas {Raoul Rivas Dblpagxegci}; Md. Ahsan Arefin {Md. Ahsan Arefin Dblpbfxheeg}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Scaling virtual organization clusters over a wide area network using the Kestrel workload management system | Lance Stout {Lance Stout Dblpbgxhffd}; Michael Fenn {Michael Fenn Dblpiaxhhf}; Michael A. Murphy {Michael A. Murphy Dblpghxchdg}; Sebastien Goasguen {Sebastien Goasguen Dblpdexfajh}

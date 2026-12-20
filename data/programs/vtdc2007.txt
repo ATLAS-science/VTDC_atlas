@@ -1,0 +1,13 @@
+# VTDC 2007 (2nd VTDC), held with SC 2007
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Experimental study of virtual machine migration in support of reservation of cluster resources | Ming Zhao {Ming Zhao Dblpzxmingzhaoc}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+Safe device driver model based on kernel-mode JVM | Shan Chen {Shan Chen Dblpcdxgjhj}; Lingling Zhou {Lingling Zhou Dblpbhgxcijg}; Rendong Ying {Rendong Ying Dblpabxiibe}; Yi Ge {Yi Ge Dblphjxfebh}
+The efficacy of live virtual machine migrations over the internet | Eric Harney {Eric Harney Dblpbhgxcjaa}; Sebastien Goasguen {Sebastien Goasguen Dblpdexfajh}; Jim Martin {Jim Martin Dblpeixdbgf}; Mike Murphy {Mike Murphy Dblpagxejbf}; Mike Westall {Mike Westall Dblpbhgxcjbf}
+MemX: supporting large memory workloads in Xen virtual machines | Michael R. Hines {Michael R. Hines Dblpabxbbbg}; Kartik Gopalan {Kartik Gopalan Dblpghxdjcd}
+Taking snapshots of virtual networked environments | Ardalan Kangarlou {Ardalan Kangarlou Dblpeaxhijc}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}; Paul Ruth {Paul Ruth Dblpebxefeb}; Patrick Eugster {Patrick Eugster Dblpbexeeed}
+Agility in virtualized utility computing | Hangwei Qian {Hangwei Qian Dblpdhxhjfa}; Elliot Miller {Elliot Miller Dblpbhgxcjca}; Wei Zhang {Wei Zhang Dblpbaxeggbyce}; Michael Rabinovich {Michael Rabinovich Dblprxmrabinovich}; Craig E. Wills {Craig E. Wills Dblpdhxfdh}
+Enabling semantic communications for virtual machines via iConnect | Himanshu Raj {Himanshu Raj Dblpicxfchi}; Radhika Niranjan {Radhika Niranjan Dblpfexejj}; Sanjay Kumar {Sanjay Kumar Dblpgfxejda}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Balasubramanian Seshasayee {Balasubramanian Seshasayee Dblpdixehfj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Scheduling virtual grids: the Magrathea system | Miroslav Ruda {Miroslav Ruda Dblpicxfida}; Jirí Denemark {Jirí Denemark Dblpjcxhaci}; Ludek Matyska {Ludek Matyska Dblpgfxgggc}
+Model-based resource selection for efficient virtual cluster deployment | Shohei Yamasaki {Shohei Yamasaki Dblpbhgxcjah}; Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}

@@ -1,0 +1,13 @@
+# VTDC 2009 (3rd VTDC), held with ICAC 2009
+# source: dblp (conf/icac) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Improving the live migration process of large enterprise applications | Stuart Hacking {Stuart Hacking Dblpbhfxbhja}; Benoit Hudzia {Benoit Hudzia Dblpcjxbaej}
+A live storage migration mechanism over wan and its performance evaluation | Takahiro Hirofuchi {Takahiro Hirofuchi Dblpjjxcceg}; Hidemoto Nakada {Hidemoto Nakada Dblpcexgied}; Hirotaka Ogawa {Hirotaka Ogawa Dblpidxfaab}; Satoshi Itoh {Satoshi Itoh Dblpegxedbf}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}
+An SLA-based resource virtualization approach for on-demand service provision | Attila Kertesz {Attila Kertesz Dblpkxattilakertesz}; Gabor Kecskemeti {Gabor Kecskemeti Dblpdbxgdhe}; Ivona Brandic {Ivona Brandic Dblphbxcbdg}
+Enabling and optimizing pilot jobs using xen based virtual machines for the HPC grid applications | Omer Khalid {Omer Khalid Dblphhxhbbe}; Richard J. Anthony {Richard J. Anthony Dblpbhfxbhjd}; Paul Nilsson {Paul Nilsson Dblpgbxhbbg}; Kate Keahey {Kate Keahey Dblpkxkatarzynakeahey}; Markus Schulz {Markus Schulz Dblpjjxhbbi}; Kevin Parrott {Kevin Parrott Dblpejxiii}; Miltos Petridis {Miltos Petridis Dblpehxeha}
+An architecture for virtual solution composition and deployment in infrastructure clouds | Alexander V. Konstantinou {Alexander V. Konstantinou Dblpjgxcej}; Tamar Eilam {Tamar Eilam Dblpbgxbcec}; Michael H. Kalantar {Michael H. Kalantar Dblpfcxdcaa}; Alexander Totok {Alexander Totok Dblpdgxgbag}; William C. Arnold {William C. Arnold Dblpbhxbaje}; Edward C. Snible {Edward C. Snible Dblpffxeadd}
+Experimental study of large-scale computing on virtualized resources | Juan C. Martinez {Juan C. Martinez Dblpbhfxbhjc}; Lixi Wang {Lixi Wang Dblpajxbaadc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}; S. Masoud Sadjadi {S. Masoud Sadjadi Dblpsxseyedmasoudsadjadi}
+Toward dependency-aware live virtual machine migration | Anthony Nocentino {Anthony Nocentino Dblpbhfxbhij}; Paul Ruth {Paul Ruth Dblpebxefeb}
+Investigating suitability for server virtualization using business application benchmarks | Tsuyoshi Tanaka {Tsuyoshi Tanaka Dblpfhxdig}; Toshiaki Tarui {Toshiaki Tarui Dblpijxehcc}; Ken Naono {Ken Naono Dblpjaxbejh}
+Towards a uniform self-configuring virtual private network for workstations and clusters in grid computing | David Isaac Wolinsky {David Isaac Wolinsky Dblpbdxfich}; Yonggang Liu {Yonggang Liu Dblpbaxeccdye}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
