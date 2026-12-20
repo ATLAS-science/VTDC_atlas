@@ -1,0 +1,10 @@
+# One row per edition of VTDC. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2006	1	sc	November 17, 2006	Tampa, Florida, USA	https://ieeexplore.ieee.org/xpl/conhome/4299339/proceeding
+2	2007	2	sc	November 2007	Reno, Nevada, USA	https://doi.org/10.1145/1408654
+3	2009	3	icac	June 15, 2009	Barcelona, Spain	https://doi.org/10.1145/1555336
+4	2010	4	hpdc	June 2010	Chicago, Illinois, USA	https://doi.org/10.1145/1851476
+5	2011	5	hpdc	June 8, 2011	San Jose, California, USA	https://doi.org/10.1145/1996121
+6	2012	6	hpdc	June 18, 2012	Delft, the Netherlands	https://doi.org/10.1145/2287056
+7	2013	7	hpdc	June 18, 2013	New York, New York, USA	https://doi.org/10.1145/2465829
+8	2015	8	hpdc	June 15, 2015	Portland, Oregon, USA	https://doi.org/10.1145/2755979

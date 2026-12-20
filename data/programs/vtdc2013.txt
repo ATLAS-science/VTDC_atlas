@@ -1,0 +1,13 @@
+# VTDC 2013 (7th VTDC), held with HPDC 2013
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Applications-aware virtual machine provisioning | Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}
+@invited Bridging the tenant-provider gap in networked cloud services | Paolo Costa {Paolo Costa Dblpehxgbbj}
+@invited VirtualWire: system support for live migrating virtual networks across clouds | Hani Jamjoom {Hani Jamjoom Dblpefxbdfa}
+@invited New frontiers in cloud computing research | Hui Lei {Hui Lei Dblplxhuilei}
+Tradeoffs in compressing virtual machine checkpoints | Kai-Yuan Hou {Kai-Yuan Hou Dblpgcxbbbd}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}; Yoshio Turner {Yoshio Turner Dblpfhxfhhc}; Sharad Singhal {Sharad Singhal Dblpbbxdaec}
+Streaming as a hypervisor service | Audun Østrem Nordal {Audun Nordal Dblpcgxbaaij}; Åge Kvalnes {Åge Kvalnes Dblpjgxhefe}; Robert Pettersen {Robert Pettersen Dblpbfixfjfb}; Dag Johansen {Dag Johansen Dblpbbxfiii}
+Evaluating hardware-assisted virtualization for deploying HPC-as-a-service | Henry Novianus Palit {Henry Novianus Palit Dblpdixcbhi}; Xiaorong Li {Xiaorong Li Dblpbdxdfhi}; Sifei Lu {Sifei Lu Dblpbgxbaibb}; Lars C. Larsen {Lars C. Larsen Dblpbhfxaiaf}; Joseph A. Setia {Joseph A. Setia Dblpbhfxaiae}
+Multi-tenancy on GPGPU-based servers | Dipanjan Sengupta {Dipanjan Sengupta Dblphhxdbgc}; Raghavendra Belapure {Raghavendra Belapure Dblpbhfxaiag}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+NRS: a system for automated network virtualization in iaas cloud infrastructures | Dimitrios Theodorou {Dimitrios Theodorou Dblpbhfxaiaa}; Rudolf H. Mak {Rudolf H. Mak Dblpbaxcgff}; Jan Just Keijser {Jan Just Keijser Dblpbhfxaiab}; Tristan Suerink {Tristan Suerink Dblpbcixhddi}

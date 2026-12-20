@@ -1,0 +1,13 @@
+# VTDC 2012 (6th VTDC), held with HPDC 2012
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Scaling I/O in virtualized multicore servers: how much I/O in 10 years and how to get there | Angelos Bilas {Angelos Bilas Dblpjgxefhi}
+@invited Virtualization, clouds and IaaS at CERN | Helge Meinhard {Helge Meinhard Dblpbfaxghce}
+Designing a flexible and modular architecture for a private cloud: a case study | Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}; Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}
+Performance evaluation of video-on-demand in virtualized environments: the client perspective | Jagmohan Chauhan {Jagmohan Chauhan Dblphjxbbbji}; Dwight J. Makaroff {Dwight J. Makaroff Dblpafxfeaf}
+Inter-rack live migration of multiple virtual machines | Umesh Deshpande {Umesh Deshpande Dblpidxbdje}; Unmesh Kulkarni {Unmesh Kulkarni Dblpffxihei}; Kartik Gopalan {Kartik Gopalan Dblpghxdjcd}
+Secure lazy provisioning of virtual desktops to a portable storage device | Luis Garcés-Erice {Luis Garcés-Erice Dblpicxcafd}; Sean Rooney {Sean Rooney Dblphhxcaeg}
+Paravirtualizing TCP | Audun Nordal {Audun Nordal Dblpcgxbaaij}; Åge Kvalnes {Åge Kvalnes Dblpjgxhefe}; Dag Johansen {Dag Johansen Dblpbbxfiii}
+Elastic IP and security groups implementation using OpenFlow | Greg Stabler {Greg Stabler Dblpbhfxaiad}; Aaron Rosen {Aaron Rosen Dblpbhfxahjj}; Sebastien Goasguen {Sebastien Goasguen Dblpdexfajh}; Kuang-Ching Wang {Kuang-Ching Wang Dblphcxfebg}
+A case for tracking and exploiting inter-node and intra-node memory content sharing in virtualized large-scale parallel systems | Lei Xia {Lei Xia Dblpdgxbjhyb}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}

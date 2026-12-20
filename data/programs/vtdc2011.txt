@@ -1,0 +1,10 @@
+# VTDC 2011 (5th VTDC), held with HPDC 2011
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Open computing infrastructures for elastic services: contrail approach | Christine Morin {Christine Morin Dblpdcxdchj}
+@invited Challenges in supporting virtual infrastructures in the cloud | Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+Performance of SAP ERP with memory virtualization using IBM active memory expansion as an example | André Bögelsack {André Bögelsack Dblpffxchde}; Marcus Homann {Marcus Homann Dblphfxbagie}; Holger Wittges {Holger Wittges Dblpcgxeiaa}; Helmut Krcmar {Helmut Krcmar Dblpkxhelmutkrcmar}
+Practical cloud evaluation from a nordic eScience user perspective | Åke Edlund {Åke Edlund Dblpejxbfa}; Maarten Koopmans {Maarten Koopmans Dblpbhfxabha}; Zeeshan Ali Shah {Zeeshan Ali Shah Dblpefxfaih}; Ilja Livenson {Ilja Livenson Dblpcfxiifc}; Frederik Orellana {Frederik Orellana Dblpiixhffc}; Jukka Kommeri {Jukka Kommeri Dblphgxfaic}; Miika Tuisku {Miika Tuisku Dblpecxgeii}; Pekka T. Lehtovuori {Pekka T. Lehtovuori Dblpajxeheg}; Klaus Marius Hansen {Klaus Marius Hansen Dblpabxebhd}; Helmut Neukirchen {Helmut Neukirchen Dblpcbxehea}; Ebba Þóra Hvannberg {Ebba Þóra Hvannberg Dblpfixhfcc}
+Reactive consolidation of virtual machines enabled by postcopy live migration | Takahiro Hirofuchi {Takahiro Hirofuchi Dblpjjxcceg}; Hidemoto Nakada {Hidemoto Nakada Dblpcexgied}; Satoshi Itoh {Satoshi Itoh Dblpegxedbf}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}
+Shadowfax: scaling in heterogeneous cluster systems via GPGPU assemblies | Alexander M. Merritt {Alexander M. Merritt Dblpjexjhch}; Vishakha Gupta {Vishakha Gupta Dblpgexdiag}; Abhishek Verma {Abhishek Verma Dblpfexdfbc}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}

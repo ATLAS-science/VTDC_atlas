@@ -1,0 +1,70 @@
+# One row per programme item of VTDC. Read by tools/import_items.py.
+year	kind	title	people	source
+2006	paper	Characterization of network processing overheads in Xen	Padma Apparao#19/3081;Srihari Makineni#49/7026;Don Newell#57/2813	dblp:conf/sc/ApparaoMN06
+2006	paper	Experiences with a Grid Gateway Architecture Using Virtual Machines	David Bannon#124/0010;Rajesh Chhabra#176/2827;Paul D. Coddington#69/5364;Daniel Cox#15/2415;Frank Crawford#176/2828;Rhys Francis#176/2903;Gerson Galang#32/9217;Graham Jenkins#00/9216;Marco La Rosa#124/0039;Steve McMahon#176/2838;Terry Rankine#135/2982;Robert Woodcock#158/2866;Ashley Wright#43/6546	dblp:conf/sc/BannonCCCCFGJRM06
+2006	paper	Sandboxing for a free-to-join grid with support for secure site-wide storage area	Edjozane Cavalcanti#176/2895;Leonardo De Assis#33/3571;Matheus Gaudencio#65/9560;Walfredo Cirne#20/2031;Francisco Vilar Brasileiro#b/FranciscoVilarBrasileiro	dblp:conf/sc/CavalcantiAGCB06
+2006	paper	Modeling Data Centers as Economic Markets for Dynamic Service Provisioning and Resource Management	David Cohen#22/148;Stuart Schaefer#176/2831	dblp:conf/sc/CohenS06
+2006	paper	Using Para-Virtualization as the Basis for a Federated PlanetLab Architecture	Chris Edwards#93/793;Aaron Harwood#27/5788	dblp:conf/sc/EdwardsH06
+2006	paper	Xen and the Art of Cluster Scheduling	Niels Fallenbeck#60/6367;Hans-Joachim Picht#160/5850;Matthew Smith#88/5808-1;Bernd Freisleben#f/BerndFreisleben	dblp:conf/sc/FallenbeckP0F06
+2006	paper	"Virtual Machine Hosting for Networked Clusters: Building the Foundations for ""Autonomic"" Orchestration"	Laura E. Grit#77/1381;David Irwin#28/760-1;Aydan R. Yumerefendi#75/6541;Jeffrey S. Chase#c/JSChase	dblp:conf/sc/GritIYC06
+2006	paper	A Feasibility Study of a Virtual Storage System for Large Organizations	H. Howie Huang#39/560;John F. Karpovich#28/663;Andrew S. Grimshaw#g/AndrewSGrimshaw	dblp:conf/sc/HuangKG06
+2006	paper	Towards Scheduling Virtual Machines Based On Direct User Input	Bin Lin#11/1186-2;Peter A. Dinda#95/2040	dblp:conf/sc/LinD06
+2006	paper	A Virtual Machine Migration System Based on a CPU Emulator	Koichi Onoue#86/5803;Yoshihiro Oyama#67/1786	dblp:conf/sc/OnoueO06
+2006	paper	Overhead Matters: A Model for Virtual Resource Management	Borja Sotomayor#s/BorjaSotomayor;Kate Keahey#k/KatarzynaKeahey;Ian T. Foster#f/IanTFoster	dblp:conf/sc/SotomayorKF06
+2006	paper	On the Design of Virtual Machine Sandboxes for Distributed Computing in Wide-area Overlays of Virtual Workstations	David Isaac Wolinsky#13/5827;Abhishek Agrawal#22/5248;P. Oscar Boykin#81/6893;Justin R. Davis#78/7855;Arijit Ganguly#36/5175;Vladimir Paramygin#176/2817;Y. Peter Sheng#176/2825;Renato J. O. Figueiredo#73/2450	dblp:conf/sc/WolinskyABDGPSF06
+2006	paper	Evaluating the Performance Impact of Xen on MPI and Process Execution For HPC Systems	Lamia Youseff#04/6658;Rich Wolski#w/RichardWolski;Brent C. Gorda#35/3985;Chandra Krintz#87/1311	dblp:conf/sc/YouseffWGK06
+2007	paper	Experimental study of virtual machine migration in support of reservation of cluster resources	Ming Zhao#z/MingZhao2;Renato J. O. Figueiredo#73/2450	dblp:conf/sc/0002F07
+2007	paper	Safe device driver model based on kernel-mode JVM	Shan Chen#23/6979;Lingling Zhou#176/2896;Rendong Ying#01/8814;Yi Ge#79/5417	dblp:conf/sc/ChenZYG07
+2007	paper	The efficacy of live virtual machine migrations over the internet	Eric Harney#176/2900;Sebastien Goasguen#34/5097;Jim Martin#48/3165;Mike Murphy#06/4915;Mike Westall#176/2915	dblp:conf/sc/HarneyGMMW07
+2007	paper	MemX: supporting large memory workloads in Xen virtual machines	Michael R. Hines#01/1116;Kartik Gopalan#67/3923	dblp:conf/sc/HinesG07
+2007	paper	Taking snapshots of virtual networked environments	Ardalan Kangarlou#40/7892;Dongyan Xu#59/5539;Paul Ruth#41/4541;Patrick Eugster#14/4443	dblp:conf/sc/KangarlouXRE07
+2007	paper	Agility in virtualized utility computing	Hangwei Qian#37/7950;Elliot Miller#176/2920;Wei Zhang#10/4661-24;Michael Rabinovich#r/MRabinovich;Craig E. Wills#37/537	dblp:conf/sc/QianMZRW07
+2007	paper	Enabling semantic communications for virtual machines via iConnect	Himanshu Raj#82/5278;Radhika Niranjan#54/499;Sanjay Kumar#65/4930;Ada Gavrilovska#76/3229;Balasubramanian Seshasayee#38/4759;Karsten Schwan#s/KarstenSchwan	dblp:conf/sc/RajNKGSS07
+2007	paper	Scheduling virtual grids: the Magrathea system	Miroslav Ruda#82/5830;Jirí Denemark#92/7028;Ludek Matyska#65/6662	dblp:conf/sc/RudaDM07
+2007	paper	Model-based resource selection for efficient virtual cluster deployment	Shohei Yamasaki#176/2907;Naoya Maruyama#99/5529;Satoshi Matsuoka#57/4464	dblp:conf/sc/YamasakiMM07
+2009	paper	Improving the live migration process of large enterprise applications	Stuart Hacking#175/1790;Benoit Hudzia#29/1049	dblp:conf/icac/HackingH09
+2009	paper	A live storage migration mechanism over wan and its performance evaluation	Takahiro Hirofuchi#99/2246;Hidemoto Nakada#24/6843;Hirotaka Ogawa#83/5001;Satoshi Itoh#46/4315;Satoshi Sekiguchi#41/5055	dblp:conf/icac/HirofuchiNOIS09
+2009	paper	An SLA-based resource virtualization approach for on-demand service provision	Attila Kertesz#k/AttilaKertesz;Gabor Kecskemeti#31/6374;Ivona Brandic#71/2136	dblp:conf/icac/KerteszKB09
+2009	paper	Enabling and optimizing pilot jobs using xen based virtual machines for the HPC grid applications	Omer Khalid#77/7114;Richard J. Anthony#175/1793;Paul Nilsson#61/7116;Kate Keahey#k/KatarzynaKeahey;Markus Schulz#99/7118;Kevin Parrott#49/888;Miltos Petridis#47/470	dblp:conf/icac/KhalidANKSPP09
+2009	paper	An architecture for virtual solution composition and deployment in infrastructure clouds	Alexander V. Konstantinou#96/249;Tamar Eilam#16/1242;Michael H. Kalantar#52/3200;Alexander Totok#36/6106;William C. Arnold#17/1094;Edward C. Snible#55/4033	dblp:conf/icac/KonstantinouEKT09
+2009	paper	Experimental study of large-scale computing on virtualized resources	Juan C. Martinez#175/1792;Lixi Wang#09/10032;Ming Zhao#z/MingZhao2;S. Masoud Sadjadi#s/SeyedMasoudSadjadi	dblp:conf/icac/MartinezWZS09
+2009	paper	Toward dependency-aware live virtual machine migration	Anthony Nocentino#175/1789;Paul Ruth#41/4541	dblp:conf/icac/NocentinoR09
+2009	paper	Investigating suitability for server virtualization using business application benchmarks	Tsuyoshi Tanaka#57/386;Toshiaki Tarui#89/4722;Ken Naono#90/1497	dblp:conf/icac/TanakaTN09
+2009	paper	Towards a uniform self-configuring virtual private network for workstations and clusters in grid computing	David Isaac Wolinsky#13/5827;Yonggang Liu#10/4223-4;Renato J. O. Figueiredo#73/2450	dblp:conf/icac/WolinskyLF09
+2010	paper	DistriBit: a distributed dynamic binary translator system for thin client computing	Haibing Guan#96/5680;Yindong Yang#05/4236;Kai Chen#c/KaiChen6;Yi Ge#79/5417;Liang Liu#10/6178-10;Ying Chen#21/5521-4	dblp:conf/hpdc/GuanYCGLC10
+2010	paper	Cluster-wide context switch of virtualized jobs	Fabien Hermenier#90/4591;Adrien Lebre#25/6482;Jean-Marc Menaud#01/2444	dblp:conf/hpdc/HermenierLM10
+2010	paper	Pools of virtual boxes: building campus grids with virtual machines	David J. Herzfeld#81/8523;Lars E. Olson#o/LarsOlson2;Craig A. Struble#50/6015	dblp:conf/hpdc/HerzfeldOS10
+2010	paper	Storage deduplication for Virtual Ad Hoc Network testbed by File-level Block Sharing	Chang-Han Jong#89/8524;Cho-Yu Jason Chiang#68/6896;Taichuan Lu#23/8524;Alexander Poylisher#27/6261;Constantin Serban#16/4738	dblp:conf/hpdc/JongCLPS10
+2010	paper	Janus: a cross-layer soft real-time architecture for virtualization	Raoul Rivas#06/4628;Md. Ahsan Arefin#15/7446;Klara Nahrstedt#45/3224	dblp:conf/hpdc/RivasAN10
+2010	paper	Scaling virtual organization clusters over a wide area network using the Kestrel workload management system	Lance Stout#16/7553;Michael Fenn#80/775;Michael A. Murphy#67/2736;Sebastien Goasguen#34/5097	dblp:conf/hpdc/StoutFMG10
+2011	keynote	Open computing infrastructures for elastic services: contrail approach	Christine Morin#32/3279	dblp:conf/hpdc/Morin11
+2011	invited	Challenges in supporting virtual infrastructures in the cloud	Dongyan Xu#59/5539	dblp:conf/hpdc/Xu11
+2011	paper	Performance of SAP ERP with memory virtualization using IBM active memory expansion as an example	André Bögelsack#55/2734;Marcus Homann#75/10684;Holger Wittges#26/4800;Helmut Krcmar#k/HelmutKrcmar	dblp:conf/hpdc/BogelsackHWK11
+2011	paper	Practical cloud evaluation from a nordic eScience user perspective	Åke Edlund#49/150;Maarten Koopmans#175/0170;Zeeshan Ali Shah#45/5087;Ilja Livenson#25/8852;Frederik Orellana#88/7552;Jukka Kommeri#76/5082;Miika Tuisku#42/6488;Pekka T. Lehtovuori#09/4746;Klaus Marius Hansen#01/4173;Helmut Neukirchen#21/4740;Ebba Þóra Hvannberg#58/7522	dblp:conf/hpdc/EdlundKSLOKTLHN11
+2011	paper	Reactive consolidation of virtual machines enabled by postcopy live migration	Takahiro Hirofuchi#99/2246;Hidemoto Nakada#24/6843;Satoshi Itoh#46/4315;Satoshi Sekiguchi#41/5055	dblp:conf/hpdc/HirofuchiNIS11
+2011	paper	Shadowfax: scaling in heterogeneous cluster systems via GPGPU assemblies	Alexander M. Merritt#94/9727;Vishakha Gupta#64/3806;Abhishek Verma#54/3512;Ada Gavrilovska#76/3229;Karsten Schwan#s/KarstenSchwan	dblp:conf/hpdc/MerrittGVGS11
+2012	keynote	Scaling I/O in virtualized multicore servers: how much I/O in 10 years and how to get there	Angelos Bilas#96/4578	dblp:conf/hpdc/Bilas12
+2012	invited	Virtualization, clouds and IaaS at CERN	Helge Meinhard#150/6724	dblp:conf/hpdc/Meinhard12
+2012	paper	Designing a flexible and modular architecture for a private cloud: a case study	Valeria Cardellini#c/ValeriaCardellini;Stefano Iannucci#16/8326	dblp:conf/hpdc/CardelliniI12
+2012	paper	Performance evaluation of video-on-demand in virtualized environments: the client perspective	Jagmohan Chauhan#79/11198;Dwight J. Makaroff#05/5405	dblp:conf/hpdc/ChauhanM12
+2012	paper	Inter-rack live migration of multiple virtual machines	Umesh Deshpande#83/1394;Unmesh Kulkarni#55/8748;Kartik Gopalan#67/3923	dblp:conf/hpdc/DeshpandeKG12
+2012	paper	Secure lazy provisioning of virtual desktops to a portable storage device	Luis Garcés-Erice#82/2053;Sean Rooney#77/2046	dblp:conf/hpdc/Garces-EriceR12
+2012	paper	Paravirtualizing TCP	Audun Nordal#26/10089;Åge Kvalnes#96/7454;Dag Johansen#11/5888	dblp:conf/hpdc/NordalKJ12
+2012	paper	Elastic IP and security groups implementation using OpenFlow	Greg Stabler#175/0803;Aaron Rosen#175/0799;Sebastien Goasguen#34/5097;Kuang-Ching Wang#72/5416	dblp:conf/hpdc/StablerRGW12
+2012	paper	A case for tracking and exploiting inter-node and intra-node memory content sharing in virtualized large-scale parallel systems	Lei Xia#36/197-1;Peter A. Dinda#95/2040	dblp:conf/hpdc/XiaD12
+2013	keynote	Applications-aware virtual machine provisioning	Abhishek Chandra#97/3628	dblp:conf/hpdc/Chandra13
+2013	invited	Bridging the tenant-provider gap in networked cloud services	Paolo Costa#47/6119	dblp:conf/hpdc/Costa13
+2013	invited	VirtualWire: system support for live migrating virtual networks across clouds	Hani Jamjoom#45/1350	dblp:conf/hpdc/Jamjoom13
+2013	invited	New frontiers in cloud computing research	Hui Lei#l/HuiLei	dblp:conf/hpdc/Lei13
+2013	paper	Tradeoffs in compressing virtual machine checkpoints	Kai-Yuan Hou#62/1113;Kang G. Shin#s/KangGShin;Yoshio Turner#57/5772;Sharad Singhal#11/3042	dblp:conf/hpdc/HouSTS13
+2013	paper	Streaming as a hypervisor service	Audun Østrem Nordal#26/10089;Åge Kvalnes#96/7454;Robert Pettersen#158/5951;Dag Johansen#11/5888	dblp:conf/hpdc/NordalKPJ13
+2013	paper	Evaluating hardware-assisted virtualization for deploying HPC-as-a-service	Henry Novianus Palit#38/2178;Xiaorong Li#13/3578;Sifei Lu#16/10811;Lars C. Larsen#175/0805;Joseph A. Setia#175/0804	dblp:conf/hpdc/PalitLLLS13
+2013	paper	Multi-tenancy on GPGPU-based servers	Dipanjan Sengupta#77/3162;Raghavendra Belapure#175/0806;Karsten Schwan#s/KarstenSchwan	dblp:conf/hpdc/SenguptaBS13
+2013	paper	NRS: a system for automated network virtualization in iaas cloud infrastructures	Dimitrios Theodorou#175/0800;Rudolf H. Mak#10/2655;Jan Just Keijser#175/0801;Tristan Suerink#128/7338	dblp:conf/hpdc/TheodorouMKS13
+2015	keynote	Efficient High Performance Computing in the Cloud	Abhishek Gupta#18/6404-2	dblp:conf/hpdc/Gupta15
+2015	invited	Bridging the Divide Between HPC and Commodity System Software	John R. Lange#65/3740	dblp:conf/hpdc/Lange15
+2015	invited	HARNESS: Bringing Real Hardware Heterogeneity to the Cloud	Guillaume Pierre#63/6649	dblp:conf/hpdc/Pierre15
+2015	paper	A2L2: An Application Aware Flexible HPC Scheduling Model for Low-Latency Allocation	Gonzalo Pedro Rodrigo Álvarez#163/5538;Per-Olov Östberg#25/6448;Erik Elmroth#36/2690;Lavanya Ramakrishnan#80/1690	dblp:conf/hpdc/AlvarezOER15
+2015	paper	Optimizing Xen Inter-domain Communications	Sébastien Christophe Frédérique Frémal#168/4070;Michel Bagein#61/4340;Pierre Manneback#18/3749	dblp:conf/hpdc/FremalBM15
+2015	paper	Umbrella: A Portable Environment Creator for Reproducible Computing on Clusters, Clouds, and Grids	Haiyan Meng#165/1280;Douglas Thain#83/1871	dblp:conf/hpdc/MengT15
+2015	paper	Integrating Containers into Workflows: A Case Study Using Makeflow, Work Queue, and Docker	Charles Zheng#03/9439-2;Douglas Thain#83/1871	dblp:conf/hpdc/ZhengT15
