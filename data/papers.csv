@@ -1,69 +1,69 @@
-edition,year,kind,title,people,session,programme
-1,2006,paper,Characterization of network processing overheads in Xen,Padma Apparao; Srihari Makineni; Don Newell,,vtdc2006.txt
-1,2006,paper,Experiences with a Grid Gateway Architecture Using Virtual Machines,David Bannon; Rajesh Chhabra; Paul D. Coddington; Daniel Cox; Frank Crawford; Rhys Francis; Gerson Galang; Graham Jenkins; Marco La Rosa; Steve McMahon; Terry Rankine; Robert Woodcock; Ashley Wright,,vtdc2006.txt
-1,2006,paper,Sandboxing for a free-to-join grid with support for secure site-wide storage area,Edjozane Cavalcanti; Leonardo De Assis; Matheus Gaudencio; Walfredo Cirne; Francisco Vilar Brasileiro,,vtdc2006.txt
-1,2006,paper,Modeling Data Centers as Economic Markets for Dynamic Service Provisioning and Resource Management,David Cohen; Stuart Schaefer,,vtdc2006.txt
-1,2006,paper,Using Para-Virtualization as the Basis for a Federated PlanetLab Architecture,Chris Edwards; Aaron Harwood,,vtdc2006.txt
-1,2006,paper,Xen and the Art of Cluster Scheduling,Niels Fallenbeck; Hans-Joachim Picht; Matthew Smith; Bernd Freisleben,,vtdc2006.txt
-1,2006,paper,"Virtual Machine Hosting for Networked Clusters: Building the Foundations for ""Autonomic"" Orchestration",Laura E. Grit; David Irwin; Aydan R. Yumerefendi; Jeffrey S. Chase,,vtdc2006.txt
-1,2006,paper,A Feasibility Study of a Virtual Storage System for Large Organizations,H. Howie Huang; John F. Karpovich; Andrew S. Grimshaw,,vtdc2006.txt
-1,2006,paper,Towards Scheduling Virtual Machines Based On Direct User Input,Bin Lin; Peter A. Dinda,,vtdc2006.txt
-1,2006,paper,A Virtual Machine Migration System Based on a CPU Emulator,Koichi Onoue; Yoshihiro Oyama,,vtdc2006.txt
-1,2006,paper,Overhead Matters: A Model for Virtual Resource Management,Borja Sotomayor; Kate Keahey; Ian T. Foster,,vtdc2006.txt
-1,2006,paper,On the Design of Virtual Machine Sandboxes for Distributed Computing in Wide-area Overlays of Virtual Workstations,David Isaac Wolinsky; Abhishek Agrawal; P. Oscar Boykin; Justin R. Davis; Arijit Ganguly; Vladimir Paramygin; Y. Peter Sheng; Renato J. O. Figueiredo,,vtdc2006.txt
-1,2006,paper,Evaluating the Performance Impact of Xen on MPI and Process Execution For HPC Systems,Lamia Youseff; Rich Wolski; Brent C. Gorda; Chandra Krintz,,vtdc2006.txt
-2,2007,paper,Experimental study of virtual machine migration in support of reservation of cluster resources,Ming Zhao; Renato J. O. Figueiredo,,vtdc2007.txt
-2,2007,paper,Safe device driver model based on kernel-mode JVM,Shan Chen; Lingling Zhou; Rendong Ying; Yi Ge,,vtdc2007.txt
-2,2007,paper,The efficacy of live virtual machine migrations over the internet,Eric Harney; Sebastien Goasguen; Jim Martin; Mike Murphy; Mike Westall,,vtdc2007.txt
-2,2007,paper,MemX: supporting large memory workloads in Xen virtual machines,Michael R. Hines; Kartik Gopalan,,vtdc2007.txt
-2,2007,paper,Taking snapshots of virtual networked environments,Ardalan Kangarlou; Dongyan Xu; Paul Ruth; Patrick Eugster,,vtdc2007.txt
-2,2007,paper,Agility in virtualized utility computing,Hangwei Qian; Elliot Miller; Wei Zhang; Michael Rabinovich; Craig E. Wills,,vtdc2007.txt
-2,2007,paper,Enabling semantic communications for virtual machines via iConnect,Himanshu Raj; Radhika Niranjan; Sanjay Kumar; Ada Gavrilovska; Balasubramanian Seshasayee; Karsten Schwan,,vtdc2007.txt
-2,2007,paper,Scheduling virtual grids: the Magrathea system,Miroslav Ruda; Jirí Denemark; Ludek Matyska,,vtdc2007.txt
-2,2007,paper,Model-based resource selection for efficient virtual cluster deployment,Shohei Yamasaki; Naoya Maruyama; Satoshi Matsuoka,,vtdc2007.txt
-3,2009,paper,Improving the live migration process of large enterprise applications,Stuart Hacking; Benoit Hudzia,,vtdc2009.txt
-3,2009,paper,A live storage migration mechanism over wan and its performance evaluation,Takahiro Hirofuchi; Hidemoto Nakada; Hirotaka Ogawa; Satoshi Itoh; Satoshi Sekiguchi,,vtdc2009.txt
-3,2009,paper,An SLA-based resource virtualization approach for on-demand service provision,Attila Kertesz; Gabor Kecskemeti; Ivona Brandic,,vtdc2009.txt
-3,2009,paper,Enabling and optimizing pilot jobs using xen based virtual machines for the HPC grid applications,Omer Khalid; Richard J. Anthony; Paul Nilsson; Kate Keahey; Markus Schulz; Kevin Parrott; Miltos Petridis,,vtdc2009.txt
-3,2009,paper,An architecture for virtual solution composition and deployment in infrastructure clouds,Alexander V. Konstantinou; Tamar Eilam; Michael H. Kalantar; Alexander Totok; William C. Arnold; Edward C. Snible,,vtdc2009.txt
-3,2009,paper,Experimental study of large-scale computing on virtualized resources,Juan C. Martinez; Lixi Wang; Ming Zhao; S. Masoud Sadjadi,,vtdc2009.txt
-3,2009,paper,Toward dependency-aware live virtual machine migration,Anthony Nocentino; Paul Ruth,,vtdc2009.txt
-3,2009,paper,Investigating suitability for server virtualization using business application benchmarks,Tsuyoshi Tanaka; Toshiaki Tarui; Ken Naono,,vtdc2009.txt
-3,2009,paper,Towards a uniform self-configuring virtual private network for workstations and clusters in grid computing,David Isaac Wolinsky; Yonggang Liu; Renato J. O. Figueiredo,,vtdc2009.txt
-4,2010,paper,DistriBit: a distributed dynamic binary translator system for thin client computing,Haibing Guan; Yindong Yang; Kai Chen; Yi Ge; Liang Liu; Ying Chen,,vtdc2010.txt
-4,2010,paper,Cluster-wide context switch of virtualized jobs,Fabien Hermenier; Adrien Lebre; Jean-Marc Menaud,,vtdc2010.txt
-4,2010,paper,Pools of virtual boxes: building campus grids with virtual machines,David J. Herzfeld; Lars E. Olson; Craig A. Struble,,vtdc2010.txt
-4,2010,paper,Storage deduplication for Virtual Ad Hoc Network testbed by File-level Block Sharing,Chang-Han Jong; Cho-Yu Jason Chiang; Taichuan Lu; Alexander Poylisher; Constantin Serban,,vtdc2010.txt
-4,2010,paper,Janus: a cross-layer soft real-time architecture for virtualization,Raoul Rivas; Md. Ahsan Arefin; Klara Nahrstedt,,vtdc2010.txt
-4,2010,paper,Scaling virtual organization clusters over a wide area network using the Kestrel workload management system,Lance Stout; Michael Fenn; Michael A. Murphy; Sebastien Goasguen,,vtdc2010.txt
-5,2011,keynote,Open computing infrastructures for elastic services: contrail approach,Christine Morin,,vtdc2011.txt
-5,2011,invited,Challenges in supporting virtual infrastructures in the cloud,Dongyan Xu,,vtdc2011.txt
-5,2011,paper,Performance of SAP ERP with memory virtualization using IBM active memory expansion as an example,André Bögelsack; Marcus Homann; Holger Wittges; Helmut Krcmar,,vtdc2011.txt
-5,2011,paper,Practical cloud evaluation from a nordic eScience user perspective,Åke Edlund; Maarten Koopmans; Zeeshan Ali Shah; Ilja Livenson; Frederik Orellana; Jukka Kommeri; Miika Tuisku; Pekka T. Lehtovuori; Klaus Marius Hansen; Helmut Neukirchen; Ebba Þóra Hvannberg,,vtdc2011.txt
-5,2011,paper,Reactive consolidation of virtual machines enabled by postcopy live migration,Takahiro Hirofuchi; Hidemoto Nakada; Satoshi Itoh; Satoshi Sekiguchi,,vtdc2011.txt
-5,2011,paper,Shadowfax: scaling in heterogeneous cluster systems via GPGPU assemblies,Alexander M. Merritt; Vishakha Gupta; Abhishek Verma; Ada Gavrilovska; Karsten Schwan,,vtdc2011.txt
-6,2012,keynote,Scaling I/O in virtualized multicore servers: how much I/O in 10 years and how to get there,Angelos Bilas,,vtdc2012.txt
-6,2012,invited,"Virtualization, clouds and IaaS at CERN",Helge Meinhard,,vtdc2012.txt
-6,2012,paper,Designing a flexible and modular architecture for a private cloud: a case study,Valeria Cardellini; Stefano Iannucci,,vtdc2012.txt
-6,2012,paper,Performance evaluation of video-on-demand in virtualized environments: the client perspective,Jagmohan Chauhan; Dwight J. Makaroff,,vtdc2012.txt
-6,2012,paper,Inter-rack live migration of multiple virtual machines,Umesh Deshpande; Unmesh Kulkarni; Kartik Gopalan,,vtdc2012.txt
-6,2012,paper,Secure lazy provisioning of virtual desktops to a portable storage device,Luis Garcés-Erice; Sean Rooney,,vtdc2012.txt
-6,2012,paper,Paravirtualizing TCP,Audun Østrem Nordal; Åge Kvalnes; Dag Johansen,,vtdc2012.txt
-6,2012,paper,Elastic IP and security groups implementation using OpenFlow,Greg Stabler; Aaron Rosen; Sebastien Goasguen; Kuang-Ching Wang,,vtdc2012.txt
-6,2012,paper,A case for tracking and exploiting inter-node and intra-node memory content sharing in virtualized large-scale parallel systems,Lei Xia; Peter A. Dinda,,vtdc2012.txt
-7,2013,keynote,Applications-aware virtual machine provisioning,Abhishek Chandra,,vtdc2013.txt
-7,2013,invited,Bridging the tenant-provider gap in networked cloud services,Paolo Costa,,vtdc2013.txt
-7,2013,invited,VirtualWire: system support for live migrating virtual networks across clouds,Hani Jamjoom,,vtdc2013.txt
-7,2013,invited,New frontiers in cloud computing research,Hui Lei,,vtdc2013.txt
-7,2013,paper,Tradeoffs in compressing virtual machine checkpoints,Kai-Yuan Hou; Kang G. Shin; Yoshio Turner; Sharad Singhal,,vtdc2013.txt
-7,2013,paper,Streaming as a hypervisor service,Audun Østrem Nordal; Åge Kvalnes; Robert Pettersen; Dag Johansen,,vtdc2013.txt
-7,2013,paper,Evaluating hardware-assisted virtualization for deploying HPC-as-a-service,Henry Novianus Palit; Xiaorong Li; Sifei Lu; Lars C. Larsen; Joseph A. Setia,,vtdc2013.txt
-7,2013,paper,Multi-tenancy on GPGPU-based servers,Dipanjan Sengupta; Raghavendra Belapure; Karsten Schwan,,vtdc2013.txt
-7,2013,paper,NRS: a system for automated network virtualization in iaas cloud infrastructures,Dimitrios Theodorou; Rudolf H. Mak; Jan Just Keijser; Tristan Suerink,,vtdc2013.txt
-8,2015,keynote,Efficient High Performance Computing in the Cloud,Abhishek Gupta,,vtdc2015.txt
-8,2015,invited,Bridging the Divide Between HPC and Commodity System Software,John R. Lange,,vtdc2015.txt
-8,2015,invited,HARNESS: Bringing Real Hardware Heterogeneity to the Cloud,Guillaume Pierre,,vtdc2015.txt
-8,2015,paper,A2L2: An Application Aware Flexible HPC Scheduling Model for Low-Latency Allocation,Gonzalo Pedro Rodrigo Álvarez; Per-Olov Östberg; Erik Elmroth; Lavanya Ramakrishnan,,vtdc2015.txt
-8,2015,paper,Optimizing Xen Inter-domain Communications,Sébastien Christophe Frédérique Frémal; Michel Bagein; Pierre Manneback,,vtdc2015.txt
-8,2015,paper,"Umbrella: A Portable Environment Creator for Reproducible Computing on Clusters, Clouds, and Grids",Haiyan Meng; Douglas Thain,,vtdc2015.txt
-8,2015,paper,"Integrating Containers into Workflows: A Case Study Using Makeflow, Work Queue, and Docker",Charles Zheng; Douglas Thain,,vtdc2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Characterization of network processing overheads in Xen,Padma Apparao; Srihari Makineni; Don Newell,,,vtdc2006.txt
+1,2006,paper,Experiences with a Grid Gateway Architecture Using Virtual Machines,David Bannon; Rajesh Chhabra; Paul D. Coddington; Daniel Cox; Frank Crawford; Rhys Francis; Gerson Galang; Graham Jenkins; Marco La Rosa; Steve McMahon; Terry Rankine; Robert Woodcock; Ashley Wright,,,vtdc2006.txt
+1,2006,paper,Sandboxing for a free-to-join grid with support for secure site-wide storage area,Edjozane Cavalcanti; Leonardo De Assis; Matheus Gaudencio; Walfredo Cirne; Francisco Vilar Brasileiro,,,vtdc2006.txt
+1,2006,paper,Modeling Data Centers as Economic Markets for Dynamic Service Provisioning and Resource Management,David Cohen; Stuart Schaefer,,,vtdc2006.txt
+1,2006,paper,Using Para-Virtualization as the Basis for a Federated PlanetLab Architecture,Chris Edwards; Aaron Harwood,,,vtdc2006.txt
+1,2006,paper,Xen and the Art of Cluster Scheduling,Niels Fallenbeck; Hans-Joachim Picht; Matthew Smith; Bernd Freisleben,,,vtdc2006.txt
+1,2006,paper,"Virtual Machine Hosting for Networked Clusters: Building the Foundations for ""Autonomic"" Orchestration",Laura E. Grit; David Irwin; Aydan R. Yumerefendi; Jeffrey S. Chase,,,vtdc2006.txt
+1,2006,paper,A Feasibility Study of a Virtual Storage System for Large Organizations,H. Howie Huang; John F. Karpovich; Andrew S. Grimshaw,,,vtdc2006.txt
+1,2006,paper,Towards Scheduling Virtual Machines Based On Direct User Input,Bin Lin; Peter A. Dinda,,,vtdc2006.txt
+1,2006,paper,A Virtual Machine Migration System Based on a CPU Emulator,Koichi Onoue; Yoshihiro Oyama,,,vtdc2006.txt
+1,2006,paper,Overhead Matters: A Model for Virtual Resource Management,Borja Sotomayor; Kate Keahey; Ian T. Foster,,,vtdc2006.txt
+1,2006,paper,On the Design of Virtual Machine Sandboxes for Distributed Computing in Wide-area Overlays of Virtual Workstations,David Isaac Wolinsky; Abhishek Agrawal; P. Oscar Boykin; Justin R. Davis; Arijit Ganguly; Vladimir Paramygin; Y. Peter Sheng; Renato J. O. Figueiredo,,,vtdc2006.txt
+1,2006,paper,Evaluating the Performance Impact of Xen on MPI and Process Execution For HPC Systems,Lamia Youseff; Rich Wolski; Brent C. Gorda; Chandra Krintz,,,vtdc2006.txt
+2,2007,paper,Experimental study of virtual machine migration in support of reservation of cluster resources,Ming Zhao; Renato J. O. Figueiredo,,,vtdc2007.txt
+2,2007,paper,Safe device driver model based on kernel-mode JVM,Shan Chen; Lingling Zhou; Rendong Ying; Yi Ge,,,vtdc2007.txt
+2,2007,paper,The efficacy of live virtual machine migrations over the internet,Eric Harney; Sebastien Goasguen; Jim Martin; Mike Murphy; Mike Westall,,,vtdc2007.txt
+2,2007,paper,MemX: supporting large memory workloads in Xen virtual machines,Michael R. Hines; Kartik Gopalan,,,vtdc2007.txt
+2,2007,paper,Taking snapshots of virtual networked environments,Ardalan Kangarlou; Dongyan Xu; Paul Ruth; Patrick Eugster,,,vtdc2007.txt
+2,2007,paper,Agility in virtualized utility computing,Hangwei Qian; Elliot Miller; Wei Zhang; Michael Rabinovich; Craig E. Wills,,,vtdc2007.txt
+2,2007,paper,Enabling semantic communications for virtual machines via iConnect,Himanshu Raj; Radhika Niranjan; Sanjay Kumar; Ada Gavrilovska; Balasubramanian Seshasayee; Karsten Schwan,,,vtdc2007.txt
+2,2007,paper,Scheduling virtual grids: the Magrathea system,Miroslav Ruda; Jirí Denemark; Ludek Matyska,,,vtdc2007.txt
+2,2007,paper,Model-based resource selection for efficient virtual cluster deployment,Shohei Yamasaki; Naoya Maruyama; Satoshi Matsuoka,,,vtdc2007.txt
+3,2009,paper,Improving the live migration process of large enterprise applications,Stuart Hacking; Benoit Hudzia,,,vtdc2009.txt
+3,2009,paper,A live storage migration mechanism over wan and its performance evaluation,Takahiro Hirofuchi; Hidemoto Nakada; Hirotaka Ogawa; Satoshi Itoh; Satoshi Sekiguchi,,,vtdc2009.txt
+3,2009,paper,An SLA-based resource virtualization approach for on-demand service provision,Attila Kertesz; Gabor Kecskemeti; Ivona Brandic,,,vtdc2009.txt
+3,2009,paper,Enabling and optimizing pilot jobs using xen based virtual machines for the HPC grid applications,Omer Khalid; Richard J. Anthony; Paul Nilsson; Kate Keahey; Markus Schulz; Kevin Parrott; Miltos Petridis,,,vtdc2009.txt
+3,2009,paper,An architecture for virtual solution composition and deployment in infrastructure clouds,Alexander V. Konstantinou; Tamar Eilam; Michael H. Kalantar; Alexander Totok; William C. Arnold; Edward C. Snible,,,vtdc2009.txt
+3,2009,paper,Experimental study of large-scale computing on virtualized resources,Juan C. Martinez; Lixi Wang; Ming Zhao; S. Masoud Sadjadi,,,vtdc2009.txt
+3,2009,paper,Toward dependency-aware live virtual machine migration,Anthony Nocentino; Paul Ruth,,,vtdc2009.txt
+3,2009,paper,Investigating suitability for server virtualization using business application benchmarks,Tsuyoshi Tanaka; Toshiaki Tarui; Ken Naono,,,vtdc2009.txt
+3,2009,paper,Towards a uniform self-configuring virtual private network for workstations and clusters in grid computing,David Isaac Wolinsky; Yonggang Liu; Renato J. O. Figueiredo,,,vtdc2009.txt
+4,2010,paper,DistriBit: a distributed dynamic binary translator system for thin client computing,Haibing Guan; Yindong Yang; Kai Chen; Yi Ge; Liang Liu; Ying Chen,,,vtdc2010.txt
+4,2010,paper,Cluster-wide context switch of virtualized jobs,Fabien Hermenier; Adrien Lebre; Jean-Marc Menaud,,,vtdc2010.txt
+4,2010,paper,Pools of virtual boxes: building campus grids with virtual machines,David J. Herzfeld; Lars E. Olson; Craig A. Struble,,,vtdc2010.txt
+4,2010,paper,Storage deduplication for Virtual Ad Hoc Network testbed by File-level Block Sharing,Chang-Han Jong; Cho-Yu Jason Chiang; Taichuan Lu; Alexander Poylisher; Constantin Serban,,,vtdc2010.txt
+4,2010,paper,Janus: a cross-layer soft real-time architecture for virtualization,Raoul Rivas; Md. Ahsan Arefin; Klara Nahrstedt,,,vtdc2010.txt
+4,2010,paper,Scaling virtual organization clusters over a wide area network using the Kestrel workload management system,Lance Stout; Michael Fenn; Michael A. Murphy; Sebastien Goasguen,,,vtdc2010.txt
+5,2011,keynote,Open computing infrastructures for elastic services: contrail approach,Christine Morin,,,vtdc2011.txt
+5,2011,invited,Challenges in supporting virtual infrastructures in the cloud,Dongyan Xu,,,vtdc2011.txt
+5,2011,paper,Performance of SAP ERP with memory virtualization using IBM active memory expansion as an example,André Bögelsack; Marcus Homann; Holger Wittges; Helmut Krcmar,,,vtdc2011.txt
+5,2011,paper,Practical cloud evaluation from a nordic eScience user perspective,Åke Edlund; Maarten Koopmans; Zeeshan Ali Shah; Ilja Livenson; Frederik Orellana; Jukka Kommeri; Miika Tuisku; Pekka T. Lehtovuori; Klaus Marius Hansen; Helmut Neukirchen; Ebba Þóra Hvannberg,,,vtdc2011.txt
+5,2011,paper,Reactive consolidation of virtual machines enabled by postcopy live migration,Takahiro Hirofuchi; Hidemoto Nakada; Satoshi Itoh; Satoshi Sekiguchi,,,vtdc2011.txt
+5,2011,paper,Shadowfax: scaling in heterogeneous cluster systems via GPGPU assemblies,Alexander M. Merritt; Vishakha Gupta; Abhishek Verma; Ada Gavrilovska; Karsten Schwan,,,vtdc2011.txt
+6,2012,keynote,Scaling I/O in virtualized multicore servers: how much I/O in 10 years and how to get there,Angelos Bilas,,,vtdc2012.txt
+6,2012,invited,"Virtualization, clouds and IaaS at CERN",Helge Meinhard,,,vtdc2012.txt
+6,2012,paper,Designing a flexible and modular architecture for a private cloud: a case study,Valeria Cardellini; Stefano Iannucci,,,vtdc2012.txt
+6,2012,paper,Performance evaluation of video-on-demand in virtualized environments: the client perspective,Jagmohan Chauhan; Dwight J. Makaroff,,,vtdc2012.txt
+6,2012,paper,Inter-rack live migration of multiple virtual machines,Umesh Deshpande; Unmesh Kulkarni; Kartik Gopalan,,,vtdc2012.txt
+6,2012,paper,Secure lazy provisioning of virtual desktops to a portable storage device,Luis Garcés-Erice; Sean Rooney,,,vtdc2012.txt
+6,2012,paper,Paravirtualizing TCP,Audun Østrem Nordal; Åge Kvalnes; Dag Johansen,,,vtdc2012.txt
+6,2012,paper,Elastic IP and security groups implementation using OpenFlow,Greg Stabler; Aaron Rosen; Sebastien Goasguen; Kuang-Ching Wang,,,vtdc2012.txt
+6,2012,paper,A case for tracking and exploiting inter-node and intra-node memory content sharing in virtualized large-scale parallel systems,Lei Xia; Peter A. Dinda,,,vtdc2012.txt
+7,2013,keynote,Applications-aware virtual machine provisioning,Abhishek Chandra,,,vtdc2013.txt
+7,2013,invited,Bridging the tenant-provider gap in networked cloud services,Paolo Costa,,,vtdc2013.txt
+7,2013,invited,VirtualWire: system support for live migrating virtual networks across clouds,Hani Jamjoom,,,vtdc2013.txt
+7,2013,invited,New frontiers in cloud computing research,Hui Lei,,,vtdc2013.txt
+7,2013,paper,Tradeoffs in compressing virtual machine checkpoints,Kai-Yuan Hou; Kang G. Shin; Yoshio Turner; Sharad Singhal,,,vtdc2013.txt
+7,2013,paper,Streaming as a hypervisor service,Audun Østrem Nordal; Åge Kvalnes; Robert Pettersen; Dag Johansen,,,vtdc2013.txt
+7,2013,paper,Evaluating hardware-assisted virtualization for deploying HPC-as-a-service,Henry Novianus Palit; Xiaorong Li; Sifei Lu; Lars C. Larsen; Joseph A. Setia,,,vtdc2013.txt
+7,2013,paper,Multi-tenancy on GPGPU-based servers,Dipanjan Sengupta; Raghavendra Belapure; Karsten Schwan,,,vtdc2013.txt
+7,2013,paper,NRS: a system for automated network virtualization in iaas cloud infrastructures,Dimitrios Theodorou; Rudolf H. Mak; Jan Just Keijser; Tristan Suerink,,,vtdc2013.txt
+8,2015,keynote,Efficient High Performance Computing in the Cloud,Abhishek Gupta,,,vtdc2015.txt
+8,2015,invited,Bridging the Divide Between HPC and Commodity System Software,John R. Lange,,,vtdc2015.txt
+8,2015,invited,HARNESS: Bringing Real Hardware Heterogeneity to the Cloud,Guillaume Pierre,,,vtdc2015.txt
+8,2015,paper,A2L2: An Application Aware Flexible HPC Scheduling Model for Low-Latency Allocation,Gonzalo Pedro Rodrigo Álvarez; Per-Olov Östberg; Erik Elmroth; Lavanya Ramakrishnan,,,vtdc2015.txt
+8,2015,paper,Optimizing Xen Inter-domain Communications,Sébastien Christophe Frédérique Frémal; Michel Bagein; Pierre Manneback,,,vtdc2015.txt
+8,2015,paper,"Umbrella: A Portable Environment Creator for Reproducible Computing on Clusters, Clouds, and Grids",Haiyan Meng; Douglas Thain,,,vtdc2015.txt
+8,2015,paper,"Integrating Containers into Workflows: A Case Study Using Makeflow, Work Queue, and Docker",Charles Zheng; Douglas Thain,,,vtdc2015.txt
