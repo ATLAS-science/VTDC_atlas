@@ -1,6 +1,6 @@
 # VTDC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/VTDC_atlas/**
+**Open the atlas: https://atlas-science.github.io/VTDC_atlas/**
 
 A map of the people of **VTDC, the International Workshop on Virtualization Technologies in Distributed Computing**: a workshop on virtual machines and other virtualization in grids, clusters and clouds.
 
